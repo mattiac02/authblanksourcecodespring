@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login page</title>
+  </head>
+  <style>
+  </style>
+  <body>
+
+
+    <div th:if="${errorMsg}" class="center" style="text-align: center;" th:text="${errorMsg}" ></div>
+    <div th:if="${logoutMsg}" class="center" style="text-align: center;" th:text="${logoutMsg}"></div>
+
+    <h1>Login</h1>
+    <form th:action="@{/login}" method="post" class="center" style="text-align: center;">
+      <label for="username">Username</label><br>
+      <input type="text" id="username" name="username" required><br>
+      <label for="password">Password</label><br>
+      <input type="text" id="password" name="password" required><br><br>
+      <button type="submit">Login</button>
+    </form>
+
+  </body>
+</html>
